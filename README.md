@@ -1,16 +1,13 @@
-## Hi there 👋
+### About
 
-<!--
-**29xmiw82s/29xmiw82s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I focus on UI/web design, HTML, CSS, and Python, with a bit of JavaScript. My projects mostly are related to OSINT Tools, Discord bots, Telegram bots.
 
-Here are some ideas to get you started:
+### Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Python` `HTML` `CSS` `JavaScript` `Flask` `Git` `Linux` `SQLite` `C++` 
+
+### Past Experience
+
+I worked on multiple discord bots, OSINT Tools, Websites and companies please DM me for my portfolio.
+
+Looking forward to work with you!
